@@ -89,9 +89,9 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *The API permits the users to send query regarding a book that they are looking for. Each book has details like it's title, author and 
-availability status. Authors are connected to their books, formin a one-to-many relationship. Users can use the API to inquire about a specific
-book in Library catalog and also to borrow books. All the users have a profile, containing their basic info.*
+:pencil2:*The API permits the users to send query regarding a book that they are looking for. Each book has details like it's title, author
+and availability status. Authors are connected to their books, formin a one-to-many relationship. USer can use the API to inquire about a
+specific book in library catalog and also borrow books. All the users have a profile, containing their basic info*
 
 ---
 
