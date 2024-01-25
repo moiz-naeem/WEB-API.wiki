@@ -137,7 +137,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ## Resources allocation
 
-|**Task**|**Student**|**Estimated time**|
+|**Task| Student |Estimated time**|
 |:Design API Structure :|:Moiz & Mikki:|:10h each:|
 |Implement API Endpoints|Santeri & Moiz |13h each| 
 |Database Integration|Mikki & Moiz|15h each| 
