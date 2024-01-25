@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: *The Librarian API serves the needs of the people interested in books. As obvious from its name, it acts as a librarian, but a smart one, and facilitates the storage and retrieval of detailed information for each book in the library. This includes metadata such as title, author, and availability status. In broader imaginary system, this API could exist as part of online learning platform, like moodle, where educators and students can directly access the library's resources according to the the course's requirements. *
 
 ---
 
@@ -89,7 +89,9 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2: *The API permits the users to send query regarding a book that they are looking for. Each book has details like it's title, author and 
+availability status. Authors are connected to their books, formin a one-to-many relationship. Users can use the API to inquire about a specific
+book in Library catalog and also to borrow books. All the users have a profile, containing their basic info.*
 
 ---
 
@@ -107,8 +109,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
-
+:pencil2: *The Book Search Application is a client that uses the Librarian API to provide users with a seamless experience in finding and exploring books. users can search for books based on titles and author using the application. The client uses the API's query functionality to retrieve information about the searched books or the books written by the author. Most importantly the client uses availability status metadata retrieved through the query to keep the users informed about the availability of the book they are interested in.*
 
 
 ## Related work
@@ -129,16 +130,16 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2: *The Google Books API allows developers to access the vast collection of books and related information available. It provides functionalities such as searching for books, retrieving book details, and accessing book reviews. Users can find information about book titles, authors, publication dates, and more. The Google Books API can be classified as a CRUD REST API because it supports Create, Read, Update, and Delete operations. A client that uses the Google Books API is the Goodreads website. Goodreads uses the Google Books API to allow users to search for books, view book details, and access reviews. *
 
 ---
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|:Design API Structure: |:Moiz & Mikki:|: 10h each:|
+|:Implement API Endpoints:|:Santeri & Moiz :|: 13h each:| 
+|:Database Integration:|:Mikki & Moiz:|:15h each:| 
+|:Testing:|:Santeri & Mikki:|:10h each:| 
+|:Documentation:|:Santeri:|:12h:| 
 |||| 
