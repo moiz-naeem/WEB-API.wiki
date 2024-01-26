@@ -89,10 +89,16 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-The API permits the users to send query regarding a book that they are looking for. Each book has details like it's title, author
-and availability status. Authors are connected to their books, formin a one-to-many relationship. USer can use the API to inquire about a
-specific book in library catalog and also borrow books. All the users have a profile, containing their basic info
+The API permits the users to send query regarding a book that they are looking for.
+Books can be searched based on their title, author, release date and subject.
+Retails has details like it's title, author, availability status and which libraries the item is located.
+Authors are connected to their books, forming a one-to-many relationship.
 
+User data is stored in profile, this data contains their registeration to libraries.
+If user has correct credentials they request to place reservation on books.
+Anonymous users can still use API without profile, but they are unable to reserve items. 
+
+![](https://raw.githubusercontent.com/moiz-naeem/WEB-API/main/LibrarianAPI.drawio.png)
 ---
 
 ## API uses
