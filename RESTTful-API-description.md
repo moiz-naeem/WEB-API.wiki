@@ -28,11 +28,10 @@ One service that the Librarian API could provide is real-time alerts when a book
 ---
 ## Related work
 
-The Google Books API allows developers to access the vast collection of books and related information available. It provides functionalities such as searching for books, retrieving book details, and accessing book reviews. Users can find information about book titles, authors, publication dates, and more. The Google Books API can be classified as a CRUD REST API because it supports Create, Read, Update, and Delete operations. A client that uses the Google Books API is the Goodreads website. Goodreads uses the Google Books API to allow users to search for books, view book details, and access reviews.
 
 Finna API provides a way to perform searches to the materials that organization participating in the Finna system are hosting. These organization consist of public libraries, archives and museums. Material types are varied, they can be books, articles, images, physical objects, videos, maps, audiobooks, etc. API is read only. Some clients use the API to find [images related to some keyword](https://finto.fi/koko/en/page/p31083), some just randomly serve images in a interesting context such [memory game](http://natlibfi.github.io/NDL-VuFind2/api/memory-game.html) or [slide show](http://natlibfi.github.io/NDL-VuFind2/api/demo.html).
 
-Open Library Search API is used to search books and book metadata, from the books in the Open Library catalog. Data returns, information about both works and editions of the books; author ID and images; book availability. Sorting options are also provided based on ratings, publication date, number of editions.
+
 
 ---
 
