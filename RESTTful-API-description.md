@@ -22,7 +22,7 @@ The API can also be queried for a simplified version of the book's status, which
 Users / client applications can contact the API for info on the books in the database. Only registered users can update the book information into the database, but anonymous users can still use the book search API without having to log in.
 
 
-![](![](https://raw.githubusercontent.com/moiz-naeem/WEB-API/main/L)
+![](![](https://github.com/moiz-naeem/WEB-API/blob/main/API_model.jpg)
 
 ---
 
