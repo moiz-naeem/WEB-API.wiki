@@ -29,7 +29,8 @@ One service that the Librarian API could provide is real-time alerts when a book
 ## Related work
 
 
-Finna API provides a way to perform searches to the materials that organization participating in the Finna system are hosting. These organization consist of public libraries, archives and museums. Material types are varied, they can be books, articles, images, physical objects, videos, maps, audiobooks, etc. API is read only. Some clients use the API to find [images related to some keyword](https://finto.fi/koko/en/page/p31083), some just randomly serve images in a interesting context such [memory game](http://natlibfi.github.io/NDL-VuFind2/api/memory-game.html) or [slide show](http://natlibfi.github.io/NDL-VuFind2/api/demo.html).
+Finna API provides a way to perform searches to the materials that organization participating in the Finna system are hosting. These organization consist of public libraries, archives and museums. Material types are varied, they can be books, articles, images, physical objects, videos, maps, audiobooks, etc. API is read only. In detail, the [Finna API](https://api.finna.fi/swagger-ui/?url=%2Fapi%2Fv1%3Fswagger) provides various endpoints, such as /record for fetching records from the primary index, /search for searching the primary index, and /bazaar/browse for obtaining Bazaar browse URLs. The API employs HTTP methods like GET and POST for specific functionalities, emphasizing the principles of Representational State Transfer (REST). Classifying the Finna API, it aligns with the RESTful style, particularly falling into the CRUD REST category. Some clients use the API to find [images related to some keyword](https://finto.fi/koko/en/page/p31083), some just randomly serve images in a interesting context such [memory game](http://natlibfi.github.io/NDL-VuFind2/api/memory-game.html) or [slide show](http://natlibfi.github.io/NDL-VuFind2/api/demo.html).
+
 
 
 
