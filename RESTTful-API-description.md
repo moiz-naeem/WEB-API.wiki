@@ -3,9 +3,9 @@
 ## Overview
 
 
-The Librarian API serves the needs of the people interested in books. 
-As is obvious from it's name, it acts as a librarian, but a smart one, and facilitates the storage and retrieval of detailed information for each book in the libraries in the system. The information includes metadata such as title, author, and availability status.
-In broader imaginary system, this API could exist as part of an online learning platform, like Moodle, where educators and students want to know about the availability of certain books in the course's requirements; the book search could be embedded on a web page, so the book's status can be displayed right next to the book mentioned on a page.
+
+The Librarian API serves the needs of people interested in books. As is obvious from its name, it acts as a librarian, but a smart one, and works as a smart assistant for books. It facilitates the storage and retrieval of detailed information for each book in the libraries in the system, reducing the number of visits to your local library to find out whether the book is available or not. You can use this API from your home to get all the information you need, including metadata such as title, author, and availability status. In a broader imaginary system, this API could exist as part of an online book discussion and suggestion forum where people, after finding the book according to their taste and need, can search for the book in their area using the Librarian API.
+
 
 ---
 
@@ -13,14 +13,7 @@ In broader imaginary system, this API could exist as part of an online learning 
 ## Main concepts and relations
 
 
-The API allows the users to send queries regarding a book that they are looking for. Books can be searched based on their title, author, release date and subject. The book data is retrieved from the system's own database.
-
-The API can return full details of the book, including the book's title, author, availability status and which libraries hold copies of the book.
-
-The API can also be queried for a simplified version of the book's status, which can then be displayed as part of a web page or some other application.
-
-Users / client applications can contact the API for info on the books in the database. Only registered users can update the book information into the database, but anonymous users can still use the book search API without having to log in.
-
+The API provides a user-friendly way for people to search for books they want. It keeps track of information about different libraries and the books they have. Each library is described by its name, location, operating hours, and the books it contains. Every book comes with important details like its ID, title, author, location, and availability status. To explore the books, users need to create an account, including a username, ID, and email. All user information is securely stored in the database. Users can then send queries to find a book or, if the book is available, reserve it. When a user reserves a book, the book's status changes to "borrowed," and it's linked to the user's account who borrowed it. This way, the API helps users easily discover and borrow books they are interested in.
 
 ![](![](https://github.com/moiz-naeem/WEB-API/blob/main/API_model.jpg)
 
@@ -28,13 +21,9 @@ Users / client applications can contact the API for info on the books in the dat
 
 ## API uses
 
+An online learning platform like Moodle could leverage the Librarian API to enhance its course material accessibility for both educators and students. In this scenario, the service aims to provide a seamless experience for users seeking information about the relevant course material for their courses. By integrating the Librarian API, Moodle can directly link the course books with the course, enabling all enrolled students to access information regarding course books directly within the platform. Additionally, educators can recommend new books related to the course within the Moodle environment. For example, when educators design course content or recommend textbooks, they can directly link the new material/book with the course using the Librarian API.
 
-The Book Search Application is a client that uses the Librarian API to provide users with a seamless experience in finding and exploring books.
-Books can be searched based on their title, author, release date and subject. The client uses the API's query functionality to retrieve information about the searched books or the books written by the author. The client uses book's status metadata retrieved through the query to keep the users informed about the location of the book they are interested in.
-
-The API allows for users with the right credentials to update book information in the database, using REST calls.
-
-The API can also be queried for a simplified version of the book's status, which can then be displayed as part of a web page or some other application.
+One service that the Librarian API could provide is real-time alerts when a book is reserved for too long, indicating that the demand for the book is higher than the number of available copies. By integrating an automated online ordering system, the API could compare the data on the availability of all the books and automatically order additional copies based on demand, ensuring that the library can meet the needs of borrowers.
 
 ---
 ## Related work
@@ -52,8 +41,8 @@ Open Library Search API is used to search books and book metadata, from the book
 
 | Task                   | Students         | Estimated Time |
 |------------------------|------------------|-----------------|
-| Design API Structure   | Moiz & Mikki     | 10h each        |
-| Implement API Endpoints| Santeri & Moiz   | 13h each        |
-| Database Integration   | Mikki & Moiz     | 15h each        |
-| Testing                | Santeri & Mikki  | 10h each        |
-| Documentation          | Santeri          | 12h             |
+| Meeting                | All              | 2h              |
+| Repo and Wiki Setup    | Moiz             | 0.5h            |
+| Writing main concepts  | Santeri          | 0.5h            |
+| Overview and API uses  | Mikki & Moiz     | 2h each         |
+| Related APIs search    | Santeri & Mikki  | 1h each         |
