@@ -4,7 +4,11 @@
 
 
 
-The Librarian API serves the needs of people interested in books. As is obvious from its name, it acts as a librarian, but a smart one, and works as a smart assistant for books. It facilitates the storage and retrieval of detailed information for each book in the libraries in the system, reducing the number of visits to your local library to find out whether the book is available or not. You can use this API from your home to get all the information you need, including metadata such as title, author, and availability status. In a broader imaginary system, this API could exist as part of an online book discussion and suggestion forum where people, after finding the book according to their taste and need, can search for the book in their area using the Librarian API.
+The Librarian API serves the needs of people interested in keeping track of their collection of books. The system allows people to establish their own libraries, either just for their private use or to share information about their collections with others.
+It facilitates the storage and retrieval of detailed information for each book in the libraries in the system. You can use this API from your home to get all the information you need about books, including metadata such as title, author, and availability status. You can keep track of which books you have and which you have since let go.
+
+In a broader imaginary system, this API could exist as part of a distributed library system, where users can showcase, borrow and even sell their books on connected marketplaces. The data could also be used for discussion forums for book enthusiasts, or used books sellers could hunt for rare books for their customers through the API.
+
 
 
 ---
@@ -13,7 +17,11 @@ The Librarian API serves the needs of people interested in books. As is obvious 
 ## Main concepts and relations
 
 
-The API provides a user-friendly way for people to search for books they want. It keeps track of information about different libraries and the books they have. Each library is described by its name, location, operating hours, and the books it contains. Every book comes with important details like its ID, title, author, location, and availability status. To explore the books, users need to create an account, including a username, ID, and email. All user information is securely stored in the database. Users can then send queries to find a book or, if the book is available, reserve it. When a user reserves a book, the book's status changes to "borrowed," and it's linked to the user's account who borrowed it. This way, the API helps users easily discover and borrow books they are interested in.
+The API provides a user-friendly way for people to search for book information.
+
+It keeps track of information about different libraries and the books they have. Each library is described by its name, location, operating hours, and the books it contains. Every book comes with important details like its ID, title, author, location, and availability status. 
+
+To explore the books, users need to create an account, including a username, ID, and email. All user information is securely stored in the database. Users can then send queries to find a book or, if the book is available, reserve it. When a user reserves a book, the book's status changes to "borrowed," and it's linked to the user's account who borrowed it. This way, the API helps users easily discover and borrow books they are interested in.
 
 ![](![](https://github.com/moiz-naeem/WEB-API/blob/main/API_model.jpg)
 
