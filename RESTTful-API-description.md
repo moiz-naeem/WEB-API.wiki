@@ -7,7 +7,7 @@
 The Librarian API serves the needs of people interested in keeping track of their collection of books. The system allows people to establish their own libraries, either just for their private use or to share information about their collections with others.
 It facilitates the storage and retrieval of detailed information for each book in the libraries in the system. You can use this API from your home to get all the information you need about books, including metadata such as title, author, and availability status. You can keep track of which books you have and which you have since let go.
 
-In a broader imaginary system, this API could exist as part of a distributed library system, where users can showcase, borrow and even sell their books on connected marketplaces. The data could also be used for discussion forums for book enthusiasts, or used books sellers could hunt for rare books for their customers through the API.
+In a broader imaginary system, this API could exist as part of a distributed library system, where users can showcase, wish-list, borrow and even sell or trade their books on connected marketplaces. The data could also be used for discussion forums for book enthusiasts, or used books sellers could hunt for rare books for their customers through the API.
 
 
 
@@ -16,22 +16,34 @@ In a broader imaginary system, this API could exist as part of a distributed lib
 
 ## Main concepts and relations
 
+API provides access to the Librarian database of users, their libraries, their books. Librarian also retains information about books that users already looked up.
 
-The API provides a user-friendly way for people to search for book information.
+If Librarian doesn't have information about a book the user was searching for, the system can look up missing book information from external sources, such as other libraries, and save book information into database for quick retrieval.
 
-It keeps track of information about different libraries and the books they have. Each library is described by its name, location, operating hours, and the books it contains. Every book comes with important details like its ID, title, author, location, and availability status. 
 
-To explore the books, users need to create an account, including a username, ID, and email. All user information is securely stored in the database. Users can then send queries to find a book or, if the book is available, reserve it. When a user reserves a book, the book's status changes to "borrowed," and it's linked to the user's account who borrowed it. This way, the API helps users easily discover and borrow books they are interested in.
+![](![](https://github.com/moiz-naeem/WEB-API/blob/main/misc/API_model.jpg)
 
-![](![](https://github.com/moiz-naeem/WEB-API/blob/main/API_model.jpg)
+
 
 ---
 
 ## API uses
 
-An online learning platform like Moodle could leverage the Librarian API to enhance its course material accessibility for both educators and students. In this scenario, the service aims to provide a seamless experience for users seeking information about the relevant course material for their courses. By integrating the Librarian API, Moodle can directly link the course books with the course, enabling all enrolled students to access information regarding course books directly within the platform. Additionally, educators can recommend new books related to the course within the Moodle environment. For example, when educators design course content or recommend textbooks, they can directly link the new material/book with the course using the Librarian API.
 
-One service that the Librarian API could provide is real-time alerts when a book is reserved for too long, indicating that the demand for the book is higher than the number of available copies. By integrating an automated online ordering system, the API could compare the data on the availability of all the books and automatically order additional copies based on demand, ensuring that the library can meet the needs of borrowers.
+The API provides a way for people to store information about their book collection, and to search for book information.
+
+It keeps track of information about different "libraries" or user's book collections. Users can keep track of their owned books, and the status of their books using the API (adding or removing a book, or updating book status).
+
+The API book information search looks up book information from the database of books. If no book information is found then it needs to be added to the database; information could be looked up from other existing APIs and saved to our database for quick retrieval.
+
+To explore the books, users need to create an account, including a username, ID, and email. All user information is securely stored in the database. Users can then send queries to find a book or, if the book is available, reserve it. When a user reserves a book, the book's status changes to "borrowed," and it's linked to the user's account who borrowed it. This way, the API helps users easily discover and borrow books they are interested in.
+
+An online learning platform like Moodle could leverage the Librarian API to enhance its course material accessibility for both educators and students. For example Moodle could include information about course books; if Librarian users have marked a course book as borrowable, they can show that someone is willing to borrow it from their collection.
+Additionally, existing libraries could also list their books in Librarian to advertise their collections.
+
+
+One service that the Librarian API could provide through wish-lists and book statuses is real-time alerts when a particular book is constantly in borrowed status in an area, indicating that the demand for the book is higher than the number of available copies. Booksellers or libraries could use this data to estimate which books they want to get in stock, or even build an automated online ordering system based on the API data to ensure that there are always enough of the right type of book available.
+
 
 ---
 ## Related work
