@@ -49,7 +49,9 @@ You can get a maximum of 5 points after completing this section. More detailed e
 
 ## Database design
 
-![database schema picture](misc/db_schema.png)
+
+![database schema picture](https://raw.githubusercontent.com/moiz-naeem/WEB-API/main/misc/db_schema.png)
+
 
 <details>
 <summary>
