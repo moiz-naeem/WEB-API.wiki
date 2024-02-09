@@ -48,6 +48,9 @@ You can get a maximum of 5 points after completing this section. More detailed e
 # Database design and implementation
 
 ## Database design
+
+![database schema picture](misc/db_schema.png)
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -77,7 +80,16 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+The User table holds key information about the system's users. The users can have zero to multiple libraries. If they borrow books from other users' libraries, this will be reflected in the Book table's borrower_id.
+
+The Book table keeps track of each book's current status. It is connected to Work table, which holds information about different books, so there is no need to save info such as book cover to multiple places. The validity start and end dates can be used to keep track of how long the book is meant to be in it's current status, but we are not storing history information of the status.
+
+The Work table stores book information which doesn't change and can be shared between many copies of the same work (=in real world there are multiple printed copies of a book).
+
+The Library table tells us where books are located and how the library can be contacted. All libraries must have one main owner (a user), but the library's contact information can point anywhere, allowing the use of shared email addresses and work phones.
+
+
+
 
 ### User
 |**Name**|**Type**|**Restrictions**|**Description**|**Characteristics**|**Links**|
