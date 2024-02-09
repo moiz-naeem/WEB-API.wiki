@@ -79,14 +79,52 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+### User
+|**Name**|**Type**|**Restrictions**|**Description**|**Characteristics**|**Links**|
+|:------:|:------:|:--------------:|:-------------:|:-----------------:|:-------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+| id | integer | | | primary key | |
+| first_name | varchar | | first name of user | not null, unique | | 
+| last_name | varchar | | last name of the user | not null, unique | | 
+| email | varchar | valid email address | email of the user| not null, unique | |
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+### Library
+|**Name**|**Type**|**Restrictions**|**Description**|**Characteristics**|**Links**|
+|:------:|:------:|:--------------:|:-------------:|:-----------------:|:-------:|
+| id | integer | | | primary key | |
+| name | varchar | | name of the library | not null, unique | | 
+| address_line_1 | varchar | | | | |
+| address_line_2 | varchar | | | | |
+| city | varchar | | | | |
+| country | varchar | valid country code | | | |
+| postal_code | varchar | valid postal code | | | |
+| contact_email | varchar | valid email address | | not null, unique || |
+| contact_phone | varchar | valid phone number | | | |
+| owner_id | integer | | | not null | fk User.id|
+
+### Book
+|**Name**|**Type**|**Restrictions**|**Description**|**Characteristics**|**Links**|
+|:------:|:------:|:--------------:|:-------------:|:-----------------:|:-------:|
+| id | integer | | | primary key | |
+| status | integer | enum | status | not null | |
+| notes | varchar | | user defined notes for book | | |
+| condition | varchar | | rating of the books condition | | |
+| validity_start | datetime | | datetime when book was borrowed | | |
+| validity_end | datetime | | datetime when book is due | | |
+| work_id | integer | | id of work that book is| not null | fk Work.id |
+| library_id | integer | | id of library where book is | | fk Library.id |
+| borrower_id | integer | | id of user who has borrowing the book | | fk User.id |
+
+### Work
+|**Name**|**Type**|**Restrictions**|**Description**|**Characteristics**|**Links**|
+|:------:|:------:|:--------------:|:-------------:|:-----------------:|:-------:|
+| id | integer | | | primary key| |
+| title | varchar | | title of work | not null | |
+| author | varchar | valid name| author of the work | not null | |
+| cover | varchar | URL | URL to cover image | | |
+| isbn | varchar | valid isbn | international standard book number| | |
+
+![Database Schema](https://raw.githubusercontent.com/moiz-naeem/WEB-API/main/misc/db_schema.png)
 
 ---
 
@@ -122,6 +160,17 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *You do not need to write anything in this section, just complete the implementation.*
 
+Database used is SQLite.
+
+### Requirements
+* SQLAlchemy
+* Flask
+* Flask-SQLAlchemy
+
+To install depencies run to following line.
+```
+pip install -r requirements.txt
+```
 ---
 
 ## Resources allocation 
