@@ -138,7 +138,6 @@ The Library table tells us where books are located and how the library can be co
 | cover | varchar | URL | URL to cover image | | |
 | isbn | varchar | valid isbn | international standard book number| | |
 
-![Database Schema](https://raw.githubusercontent.com/moiz-naeem/WEB-API/main/misc/db_schema.png)
 
 ---
 
