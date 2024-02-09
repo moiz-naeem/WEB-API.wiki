@@ -118,7 +118,7 @@ The Library table tells us where books are located and how the library can be co
 |**Name**|**Type**|**Restrictions**|**Description**|**Characteristics**|**Links**|
 |:------:|:------:|:--------------:|:-------------:|:-----------------:|:-------:|
 | id | integer | | | primary key | |
-| status | integer | enum | status | not null | |
+| status | integer | enum | status of the book, only allows specific values (available to borrow, borrowed, private, removed, on hold) | not null | |
 | notes | varchar | | user defined notes for book | | |
 | condition | varchar | | rating of the books condition | | |
 | validity_start | datetime | | datetime when book was borrowed | | |
