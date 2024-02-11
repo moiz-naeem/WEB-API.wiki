@@ -82,7 +82,7 @@ pip install -r requirements.txt
 ```
 ---
 
-To create test database with dummy data run the following:
+To test database run the following:
 
 ```
 pytest db_test.py
