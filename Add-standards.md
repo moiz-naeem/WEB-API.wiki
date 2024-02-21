@@ -23,7 +23,7 @@ The Library table tells us where books are located and how the library can be co
 | id | integer | | | primary key | |
 | first_name | varchar | letters | first name of user | not null | |
 | last_name | varchar | letters | last name of the user | not null | |
-| email | varchar | valid email address | email of the user| not null, unique | |
+| email | varchar | [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321.txt) | email of the user| not null, unique | |
 
 ### Library
 |**Name**|**Type**|**Restrictions**|**Description**|**Characteristics**|**Links**|
@@ -33,9 +33,9 @@ The Library table tells us where books are located and how the library can be co
 | address_line_1 | varchar | letters or numbers | address of library | | |
 | address_line_2 | varchar | letters or numbers | as above | | |
 | city | varchar | letters | | | |
-| country | varchar | valid country code | | | |
+| country | varchar | ISO 3166-1 alpha-2 | | | |
 | postal_code | varchar | valid postal code | | | |
-| contact_email | varchar | valid email address | | not null, unique || |
+| contact_email | varchar | [RFC 5321](https://www.rfc-editor.org/rfc/rfc5321.txt) | | not null, unique || |
 | contact_phone | varchar | valid phone number | | | |
 | owner_id | integer | valid id | id of user who owns the library | not null | fk User.id |
 
@@ -46,8 +46,8 @@ The Library table tells us where books are located and how the library can be co
 | status | integer | enum | only allows specific values (available, borrowed, private, removed, on hold) | not null | |
 | notes | varchar | letters or numbers | user defined notes for book | | |
 | condition | varchar | letters or numbers | rating of the books condition | | |
-| validity_start | datetime | start before end | datetime when book was borrowed | | |
-| validity_end | datetime | end after start | datetime when book is due | | |
+| validity_start | datetime | ISO 8601 | datetime when book was borrowed | | |
+| validity_end | datetime | ISO 8601 | datetime when book is due | | |
 | work_id | integer | valid id | id of work that book is| not null | fk Work.id |
 | library_id | integer | valid id | id of library where book is | not null | fk Library.id |
 | borrower_id | integer | valid id | id of user who has borrowing the book | | fk User.id |
@@ -58,7 +58,7 @@ The Library table tells us where books are located and how the library can be co
 | id | integer | | | primary key| |
 | title | varchar | letters or numbers | title of work | not null | |
 | author | varchar | valid name| author of the work | not null | |
-| cover | varchar | URL | URL to cover image | | |
+| cover | varchar | RFC3986 | URL to cover image | | |
 | isbn | varchar | valid isbn | international standard book number| | |
 
 
