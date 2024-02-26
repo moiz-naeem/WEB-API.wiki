@@ -54,10 +54,16 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|   Resource name   |                                                          Resource url                                                          | Resource description |    Supported Methods     | Implemented |
+| :---------------: | :----------------------------------------------------------------------------------------------------------------------------: | :------------------: | :----------------------: | :---------: |
+|  UserCollection   |                                                            /users/                                                             |                      |      GET <br> POST       |             |
+|     UserItem      |                                                     /users/\<user:user\>/                                                      |                      | GET <br> PUT <br> DELETE |             |
+| LibraryCollection |                                        /libraries/ <br> /users/\<user:user\>/libraries/                                        |                      |      GET <br> POST       |             |
+|    LibraryItem    |                    /libraries/\<library:library\>/ <br> /users/\<user:user\>/libraries/\<library:library\>/                    |                      | GET <br> PUT <br> DELETE |             |
+|  BookCollection   |              /libraries/\<library:library\>/books/ <br> /users/\<user:user\>/libraries/\<library:library\>/books/              |                      |      GET <br> POST       |             |
+|     BookItem      | /libraries/\library:library\>/books/\book:book\>/ <br> /users/\<user:user\>/libraries/\<library:library\>/books/\<book:book\>/ |                      | GET <br> PUT <br> DELETE |             |
+|  WorkCollection   |                                                              TBD                                                               |                      |      GET <br> POST       |             |
+|     WorkItem      |                                                              TBD                                                               |                      | GET <br> PUT <br> DELETE |             |
 
 ---
 
