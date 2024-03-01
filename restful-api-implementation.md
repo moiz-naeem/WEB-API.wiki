@@ -51,21 +51,22 @@ A list of all resourcess. Each resource should include its URL, a short descript
 </details>
 
 ---
-
-:pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
-
 Converters omitted from table for readability
 
-|   Resource name   |                       Resource url                       |                        Resource description                        | Supported Methods |
-| :---------------: | :------------------------------------------------------: | :----------------------------------------------------------------: | :---------------: |
-|  UserCollection   |                         /users/                          |                    Collection of all the users                     |     GET POST      |
-|     UserItem      |                     /users/\<user>/                      |                          single User item                          |  GET PUT DELETE   |
-| LibraryCollection |        /libraries/ <br> /users/\<user>/libraries/        | Collection of either all libraries or one’s owned by specific user |     GET POST      |
-|    LibraryItem    |          /users/\<user>/libraries/\<library\>/           |                        Single Library item                         |  GET PUT DELETE   |
-|  BookCollection   | /books/ <br> /users/\<user\>/libraries/\<library>/books/ |    Collection of either all books or one’s in specific library     |     GET POST      |
-|     BookItem      |    /users/\<user>/libraries/\<library>/books/\<book>/    |                          Single Book item                          |  GET PUT DELETE   |
-|  WorkCollection   |                         /works/                          |        Collection of all the works in all of the libraries         |     GET POST      |
-|     WorkItem      |                     /works/\<work>/                      |                          Single work item                          |  GET PUT DELETE   |
+|   Resource name   |                       Resource url                       |                        Resource description                        |
+| :---------------: | :------------------------------------------------------: | :----------------------------------------------------------------: |
+|  UserCollection   |                         /users/                          |                    Collection of all the users                     |
+|     UserItem      |                     /users/\<user>/                      |                          single User item                          |
+| LibraryCollection |        /libraries/ <br> /users/\<user>/libraries/        | Collection of either all libraries or one’s owned by specific user |
+|    LibraryItem    |          /users/\<user>/libraries/\<library\>/           |                        Single Library item                         |
+|  BookCollection   | /books/ <br> /users/\<user\>/libraries/\<library>/books/ |    Collection of either all books or one’s in specific library     |
+|     BookItem      |    /users/\<user>/libraries/\<library>/books/\<book>/    |                          Single Book item                          |
+|  WorkCollection   |                         /works/                          |        Collection of all the works in all of the libraries         |
+|     WorkItem      |                     /works/\<work>/                      |                          Single work item                          |
+### Supported Methods
+Every collection supports GET and POST.
+Every item supports GET, PUT and DELETE.
+
 ---
 
 ## Basic implementation
@@ -184,15 +185,6 @@ This section lists the additional features that will be graded as part of the AP
 
 ### URL Converters
 
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if you used URL converters</strong>
-</summary>
-<bloquote>
-Write a short rationale of how URL converters are used, including your thoughts on the possible trade-offs. Go through all URL parameters in your API and describe whether they use a converter, what property is used for converting, or why it's not using a converter.
-</bloquote>
-</details>
-
 ---
 
 All resource items use converters.
@@ -208,15 +200,6 @@ String encoding follows [RFC 3986](https://www.rfc-editor.org/rfc/rfc3986).
 ---
 
 ### Schema Validation
-
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if you used JSON schema validation</strong>
-</summary>
-<bloquote>
-Write a short description of your JSON schemas, including key decision making for choosing how to validate each field. 
-</bloquote>
-</details>
 
 ---
 
