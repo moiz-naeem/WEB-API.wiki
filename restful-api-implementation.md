@@ -54,17 +54,18 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|   Resource name   |                                                          Resource url                                                          | Resource description |    Supported Methods     | Implemented |
-| :---------------: | :----------------------------------------------------------------------------------------------------------------------------: | :------------------: | :----------------------: | :---------: |
-|  UserCollection   |                                                            /users/                                                             |                      |      GET <br> POST       |             |
-|     UserItem      |                                                     /users/\<user:user\>/                                                      |                      | GET <br> PUT <br> DELETE |             |
-| LibraryCollection |                                        /libraries/ <br> /users/\<user:user\>/libraries/                                        |                      |      GET <br> POST       |             |
-|    LibraryItem    |                    /libraries/\<library:library\>/ <br> /users/\<user:user\>/libraries/\<library:library\>/                    |                      | GET <br> PUT <br> DELETE |             |
-|  BookCollection   |              /libraries/\<library:library\>/books/ <br> /users/\<user:user\>/libraries/\<library:library\>/books/              |                      |      GET <br> POST       |             |
-|     BookItem      | /libraries/\library:library\>/books/\book:book\>/ <br> /users/\<user:user\>/libraries/\<library:library\>/books/\<book:book\>/ |                      | GET <br> PUT <br> DELETE |             |
-|  WorkCollection   |                                                              TBD                                                               |                      |      GET <br> POST       |             |
-|     WorkItem      |                                                              TBD                                                               |                      | GET <br> PUT <br> DELETE |             |
+Converters omitted from table for readability
 
+|   Resource name   |                       Resource url                       |                        Resource description                        | Supported Methods |
+| :---------------: | :------------------------------------------------------: | :----------------------------------------------------------------: | :---------------: |
+|  UserCollection   |                         /users/                          |                    Collection of all the users                     |     GET POST      |
+|     UserItem      |                     /users/\<user>/                      |                          single User item                          |  GET PUT DELETE   |
+| LibraryCollection |        /libraries/ <br> /users/\<user>/libraries/        | Collection of either all libraries or one’s owned by specific user |     GET POST      |
+|    LibraryItem    |          /users/\<user>/libraries/\<library\>/           |                        Single Library item                         |  GET PUT DELETE   |
+|  BookCollection   | /books/ <br> /users/\<user\>/libraries/\<library>/books/ |    Collection of either all books or one’s in specific library     |     GET POST      |
+|     BookItem      |    /users/\<user>/libraries/\<library>/books/\<book>/    |                          Single Book item                          |  GET PUT DELETE   |
+|  WorkCollection   |                         /works/                          |        Collection of all the works in all of the libraries         |     GET POST      |
+|     WorkItem      |                     /works/\<work>/                      |                          Single work item                          |  GET PUT DELETE   |
 ---
 
 ## Basic implementation
@@ -157,7 +158,15 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+### Addressability
+Every resource item is uniquely addressable through api.
+
+### Uniform interface
+All methods on the same resource use the same uri.
+
+### Statelessness
+Application does not store any information between request. 
+Every single request works contains everything needed by the server to complete the request. 
 
 ---
 
@@ -186,7 +195,15 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+All resource items use converters.
+String encoding follows [RFC 3986](https://www.rfc-editor.org/rfc/rfc3986).
+
+| Converter |  Type   |    Column    |
+| :-------: | :-----: | :----------: |
+|   user    | string  | User.handle  |
+|  library  | string  | Library.name |
+|   book    | integer |   Book.id    |
+|   work    | integer |   Work.id    |
 
 ---
 
@@ -203,7 +220,11 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+All strings fields are validated with format as string, and their length as checked to be within limits. 
+Email address fields are checked to conform with  [RFC 6531](https://datatracker.ietf.org/doc/html/rfc6531). 
+Date-time fields are validate to conform with [RFC 3339, section 5.6](https://datatracker.ietf.org/doc/html/rfc3339#section-5.6). 
+URI fields are validated to conform with [RFC 3986](https://datatracker.ietf.org/doc/html/rfc3986)
+Country code is checked to have length of 2, correct country code is not enforced.
 
 ---
 
