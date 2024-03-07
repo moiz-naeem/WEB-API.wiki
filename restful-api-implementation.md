@@ -45,6 +45,9 @@ In the folder where you've downloaded the project, on windows cmd you would run 
 1. Create database
 `flask init-db`
 
+1. (optional) Populate database with example data
+`flask gen-db`
+
 1. And finally start the app
 `flask run`
 
