@@ -51,11 +51,20 @@ In the folder where you've downloaded the project, on windows cmd you would run 
 1. And finally start the app
 `flask run`
 
+To empty the database of all data, run `flask empty-db`
 
-While app is running, you can use http client such as postman to send requests to the app.
+While the app is running, you can use http client such as postman to send requests to the app.
 You can also access the GET calls via a browser, by going to the address such as:
 
 http://localhost:5000/api/libraries/
+
+
+Or look up example user Alice:
+
+http://localhost:5000/api/users/alice123
+
+
+
 
 
 
