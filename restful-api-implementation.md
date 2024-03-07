@@ -1,59 +1,12 @@
-# Important information for Deadline 3
-
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 3** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
-
----
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
-</summary>
-
-<bloquote>
-In this section you must implement a RESTful API. <strong>The minimum requirements are summarized in the&nbsp;<a href="https://lovelace.oulu.fi/ohjelmoitava-web/ohjelmoitava-web/pwp-project-work-assignment/#minimum-requirements-and-constraints">Minimum Requirements</a>&nbsp;section of the Project Work Assignment. If you do not meet the minimum requirements this section WILL NOT be evaluated. </strong>
-<h3>CHAPTER GOALS</h3>
-<ul>
-<li>Implement a RESTful API</li>
-<li>Write tests for the API</li>
-</ul>
-</bloquote>
-
-</details>
-
----
-<details>
-<summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 20 points)</strong>
-</summary>
-
-<bloquote>
-You can get a maximum of 20 points after completing this section. More detailed evaluation is provided in the evaluation sheet in Lovelace.
-</bloquote>
-
-</details>
-
----
-
 # RESTful API implementation
 
+
 ## List of implemented resources
-
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-A list of all resourcess. Each resource should include its URL, a short description and supported methods. You should mark also which is the name of the class implementing the resource (if you have implemented such resource) Consider that you do not need to implement every resource you initially planned. &nbsp; The minimum requirements are summarized in the <a href="https://lovelace.oulu.fi/ohjelmoitava-web/ohjelmoitava-web/pwp-project-work-assignment/#minimum-requirements-and-constraints">Minimum requirements section</a> from the Project work assignment. 
-
-</bloquote>
-
-</details>
 
 ---
 Converters omitted from table for readability
 
-|   Resource name   |                       Resource url                       |                        Resource description                        |
+|   Resource name / class name   |                       Resource url                       |                        Resource description                        |
 | :---------------: | :------------------------------------------------------: | :----------------------------------------------------------------: |
 |  UserCollection   |                         /users/                          |                    Collection of all the users                     |
 |     UserItem      |                     /users/\<user>/                      |                          single User item                          |
@@ -63,6 +16,7 @@ Converters omitted from table for readability
 |     BookItem      |    /users/\<user>/libraries/\<library>/books/\<book>/    |                          Single Book item                          |
 |  WorkCollection   |                         /works/                          |        Collection of all the works in all of the libraries         |
 |     WorkItem      |                     /works/\<work>/                      |                          Single work item                          |
+
 ### Supported Methods
 Every collection supports GET and POST.
 Every item supports GET, PUT and DELETE.
@@ -70,6 +24,38 @@ Every item supports GET, PUT and DELETE.
 ---
 
 ## Basic implementation
+
+
+To start the program, run it in flask.
+
+In the folder where you've downloaded the project, on windows cmd you would run the following when starting the app for the first time.
+
+1. Initiate virtual environment:
+`python3 -m venv WEB-API`
+
+1. Go to virtual environment:
+`WEB-API\Scripts\activate.bat`
+
+1. Install app
+`pip install -e .`
+
+1. Set active app
+`set FLASK_APP=librerian`
+
+1. Create database
+`flask init-db`
+
+1. And finally start the app
+`flask run`
+
+
+While app is running, you can use http client such as postman to send requests to the app.
+You can also access the GET calls via a browser, by going to the address such as:
+
+http://localhost:5000/api/libraries/
+
+
+
 <details>
 <summary>
 :computer:&nbsp;&nbsp;&nbsp;&nbsp; <strong>TODO: SOFTWARE TO DELIVER IN THIS SECTION</strong>
@@ -100,10 +86,6 @@ Every item supports GET, PUT and DELETE.
 
 </details>
 
----
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
-
----
 
 ### RESTful API testing
 <details>
