@@ -62,7 +62,7 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-:pencil2: *Draw here your state machine diagram*
+![Application State Diagram](https://github.com/moiz-naeem/WEB-API/assets/32382123/d0faf59c-f11f-49d2-a2aa-8f364b00f326)
 
 ---
 
@@ -97,9 +97,7 @@ For all resources you must cover:
 
 ---
 
-
-:pencil2: <em>Put the link to your API documentation here</em>
-
+Assuming you are running API, docs can be found in the Flasgger default [http://localhost:5000/apidocs](http://localhost:5000/apidocs)
 
 ---
 
