@@ -62,7 +62,7 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-![Application State Diagram](https://github.com/moiz-naeem/WEB-API/assets/32382123/d0faf59c-f11f-49d2-a2aa-8f364b00f326)
+![Application State Diagram](https://github.com/moiz-naeem/WEB-API/assets/32382123/9b55cc61-ba27-4ca5-a751-866be5eec397)
 
 ---
 
