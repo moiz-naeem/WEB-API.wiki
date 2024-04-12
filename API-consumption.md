@@ -1,8 +1,3 @@
-# Important information for Deadline 5
-
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 5** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
-
 ---
 <details>
 <summary>
@@ -26,17 +21,6 @@ In addition, you must include an auxiliary service that interacts with your API 
 </details>
 
 ---
-
-<details>
-<summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 30 points)</strong>
-</summary>
-
-<bloquote>
-You can get a maximum of 30 points after completing this section. You can check more detailed assessment criteria in the Lovelace return box for Deadline 5. 
-</bloquote>
-
-</details>
 
 ---
 
@@ -62,18 +46,11 @@ You must provide a description of the application. You must clarify which are th
 :pencil2: *Write here your application description*
 
 Book lister is a python app that can be used to list all books in all libraries, and show where the book is located.
+The librerian can store information about books which aren't actually available in any of the libraries. This application searches for the books that exist as copies in any library, and can then show the name and city of the library where a book exists.
 
-Application uses GET calls:
-* /api/books/ to retrieve books that have copies in the system (it's possible to have works with no existing copies in the libraries)
-* /api/works/ to retrieve the book title
-* /api/libraries/ to retrieve all libraries information
+Code can be found in https://github.com/moiz-naeem/WEB-API/blob/main/misc/book_lister.py 
 
-
-Application has GUI based on tkinter:
-![image](https://github.com/moiz-naeem/WEB-API/assets/145639560/b7830d04-0761-4811-ab8e-e0ee562dc6d9)
-
-
-
+Requires installation of requests package.
 
 
 ---
@@ -95,7 +72,15 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
+
+Application uses GET calls:
+* /api/books/ to retrieve books that have copies in the system (it's possible to have works with no existing copies in the libraries)
+* /api/works/ to retrieve the book title
+* /api/libraries/ to retrieve all libraries information
+
+
 :pencil2: *Draw your diagram here including a discussion of use cases*
+
 
 ---
 
@@ -170,6 +155,12 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+
+
+Application has GUI based on tkinter:
+![image](https://github.com/moiz-naeem/WEB-API/assets/145639560/b7830d04-0761-4811-ab8e-e0ee562dc6d9)
+
+
 
 ---
 
