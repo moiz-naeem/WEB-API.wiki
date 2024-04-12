@@ -61,6 +61,21 @@ You must provide a description of the application. You must clarify which are th
 ---
 :pencil2: *Write here your application description*
 
+Book lister is a python app that can be used to list all books in all libraries, and show where the book is located.
+
+Application uses GET calls:
+* /api/books/ to retrieve books that have copies in the system (it's possible to have works with no existing copies in the libraries)
+* /api/works/ to retrieve the book title
+* /api/libraries/ to retrieve all libraries information
+
+
+Application has GUI based on tkinter:
+![image](https://github.com/moiz-naeem/WEB-API/assets/145639560/b7830d04-0761-4811-ab8e-e0ee562dc6d9)
+
+
+
+
+
 ---
 
 ### Functional requirements
