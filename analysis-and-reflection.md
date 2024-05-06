@@ -1,41 +1,3 @@
-# Important information for final deadline
-
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by final deadline** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
-
----
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
-</summary>
-
-<bloquote>
-In this section we would like that you reflect about the work you have done during the course.
-<h3>SECTION GOALS:</h3>
-<ul>
-	<li>Reflect about own learning</li>
-	<li>Feedback on course instruction</li>
-</ul>
-
-</bloquote>
-
-</details>
-
----
-
-<details>
-<summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 5 points)</strong>
-</summary>
-
-<bloquote>
-You can get a maximum of 5 points after completing the Analysis and Reflection section. More information in Lovelace return box for Final deadline.
-</bloquote>
-
-</details>
-
----
-
 # Analysis and reflection
 
 ## Future Work
@@ -57,6 +19,12 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
+
+
+
+
+
+
 ---
 
 ## Lessons learnt
@@ -75,7 +43,9 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+For future projects it would help having even more clear specifications for the application. We had an idea we thought was clear at the start, but it still ended up getting refined over time. The structure of the course is smart in forcing the team to think of these things for the first deadlines, but even more could have been done to ensure everyone understood the project the same way. We could have been reducing the functionality to the most important bits. Determining more clearly what were the most important, key aspects of the application, could have helped us reach a more impressive "end product" especially considering our timing issues.
+
+
 ---
 
 
@@ -97,6 +67,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
+Perhaps the biggest hurdle for our project was time constraints due to the team members having several other courses ongoing at the same time, making it impossible to focus on the project full time. We struggled with dividing the work. In a similar project it could be beneficial to have clear and regular time slots for doing the work together- for example, reserving a specific day of the week for a project meeting and work. We worked in short spurts instead of continuously, which may be similar to a situation where the team has multiple projects ongoing at the same time but has to prioritize each week to keep all projects afloat, but didn't make it easier to understand what was being done by who. Need to improve on communication.
+
+
 ---
 
 ## Comments about the course
@@ -115,7 +88,11 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+The way the project work assignment is split into deliverables was good, it forces groups to think about purpose and structure before diving in to the coding part. It may be beneficial to schedule more of the exercises to be completed before starting on the project work- this is a common issue in most university courses, where students are expected to demonstrate their learning through project work before the learning has even properly started, leading to situations where people scramble to meet deadlines by having the students lean hard into previous knowledge “just to survive” instead of taking the time to study new things.
+
+The course content is separate from the Moodle platform, which makes it more difficult to stay on top of all the deadlines for all ongoing courses. All tasks/return boxes could have been displayed from the start for clarity, and to have the option of working on those in advance if there was more slack in the schedule at the start of the course. 
+
+
 ---
 
 ## Resources allocation
