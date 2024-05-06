@@ -19,10 +19,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
+Queries using parameters could be added for flexibility. Adding books is bit convoluted, as you need to first add the work (the base data of a book that doesn't change) before adding "copies of the book" anywhere. A client application could combine adding a work and a book into to single action, if the work doesn't exist in the system, but this wasn't implemented in the client application so far.
 
-
-For the client application it could likely be sped up by storing the query results after one search, and using data from those, instead of doing multiple searches when fetching the data for the lists. Book search could be done using external sources as well as the library, to look up an ISBN for example with an alternate search engine and then using the ISBN to look up a book in our Librerian systems.
-
+For the currently implemented client application it could likely be sped up by storing the query results after one search, and using data from those, instead of doing multiple searches when fetching the data for the lists. Book search could be done using external sources as well as the library, to look up an ISBN for example with an alternate search engine and then using the ISBN to look up a book in our Librerian systems.
 
 
 ---
