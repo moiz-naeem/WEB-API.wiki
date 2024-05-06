@@ -21,7 +21,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-
+For the client application it could likely be sped up by storing the query results after one search, and using data from those, instead of doing multiple searches when fetching the data for the lists. Book search could be done using external sources as well as the library, to look up an ISBN for example with an alternate search engine and then using the ISBN to look up a book in our Librerian systems.
 
 
 
