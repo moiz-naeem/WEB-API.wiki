@@ -6,25 +6,27 @@
 ---
 Converters omitted from table for readability
 
-|   Resource name / class name   |                       Resource url                       |                        Resource description                        |
-| :---------------: | :------------------------------------------------------: | :----------------------------------------------------------------: |
-|  UserCollection   |                         /users/                          |                    Collection of all the users                     |
-|     UserItem      |                     /users/\<user>/                      |                          single User item                          |
-| LibraryCollection |        /libraries/ <br> /users/\<user>/libraries/        | Collection of either all libraries or one’s owned by specific user |
-|    LibraryItem    |          /users/\<user>/libraries/\<library\>/           |                        Single Library item                         |
-|  BookCollection   | /books/ <br> /users/\<user\>/libraries/\<library>/books/ |    Collection of either all books or one’s in specific library     |
-|     BookItem      |    /users/\<user>/libraries/\<library>/books/\<book>/    |                          Single Book item                          |
-|  WorkCollection   |                         /works/                          |        Collection of all the works in all of the libraries         |
-|     WorkItem      |                     /works/\<work>/                      |                          Single work item                          |
+
+| Resource name / class name |                  Resource url                   |            Resource description             |
+| :------------------------: | :---------------------------------------------: | :-----------------------------------------: |
+|       UserCollection       |                     /users/                     |         Collection of all the users         |
+|          UserItem          |                 /users/{user}/                  |              Single User item               |
+|  LibraryGlobalCollection   |                   /libraries/                   |       Collection of all the libraries       |
+|   LibraryLocalCollection   |            /users/{user}/libraries/             | Collection libraries owned by specific user |
+|        LibraryItem         |       /users/{user}/libraries/{library}/        |             Single Library item             |
+|    BookGlobalCollection    |                     /books/                     |         Collection of all the books         |
+|       BookCollection       |    /users/{user}/libraries/{library}/books/     |   Collection of books in specific library   |
+|          BookItem          | /users/{user}/libraries/{library}/books/{book}/ |              Single Book item               |
+|       WorkCollection       |                     /works/                     |         Collection of all the works         |
+|          WorkItem          |                 /works/{work}/                  |              Single work item               |
 
 ### Supported Methods
-Every collection supports GET and POST.
+Global collection only support GET, other collections support GET and POST
 Every item supports GET, PUT and DELETE.
 
 ---
 
 ## Basic implementation
-
 
 To start the program, run it in flask.
 
