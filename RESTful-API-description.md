@@ -13,17 +13,14 @@ In a broader imaginary system, this API could exist as part of a distributed lib
 
 ---
 
-
 ## Main concepts and relations
 
-API provides access to the Librarian database of users, their libraries, their books. Librarian also retains information about books that users already looked up.
-
-If Librarian doesn't have information about a book the user was searching for, the system can look up missing book information from external sources, such as other libraries, and save book information into database for quick retrieval.
-
-
-![](![](https://github.com/moiz-naeem/WEB-API/blob/main/misc/API_model.jpg)
-
-
+API deals with four concepts, which are users, libraries, books and works.
+User is a person register to the system, which then can create libraries which are collections of books.
+User can have multiple libraries.
+Book is an instance of work with some additional detail, where work is the essential information about that book.
+ 
+![System overview](https://github.com/moiz-naeem/WEB-API/assets/32382123/52da19ae-2ebc-4d6a-8a48-4e9257442f16)
 
 ---
 
@@ -48,6 +45,11 @@ One service that the Librarian API could provide through wish-lists and book sta
 ---
 ## Related work
 
+[Discogs API](https://www.discogs.com/developers/) is quite similar to our systems, but in Discogs cause they are listing musical records instead of books.
+Their documentation says it is RESTful.
+Collection of records is called folder and abstract of the item is called release, instance of release is simply called collection item.
+Adding new item to folder is done sending post request into ``/users/{username}/collection/folders/{folder_id}/releases/{release_id}``,
+which will add instance of release with id of ``release_id`` into folder with id with ``folder_id`` for user with name ``username``.
 
 Finna API provides a way to perform searches to the materials that organization participating in the Finna system are hosting. These organization consist of public libraries, archives and museums. Material types are varied, they can be books, articles, images, physical objects, videos, maps, audiobooks, etc. API is read only. In detail, the [Finna API](https://api.finna.fi/swagger-ui/?url=%2Fapi%2Fv1%3Fswagger) provides various endpoints, such as /record for fetching records from the primary index, /search for searching the primary index, and /bazaar/browse for obtaining Bazaar browse URLs. The API employs HTTP methods like GET and POST for specific functionalities, emphasizing the principles of Representational State Transfer (REST). Classifying the Finna API, it aligns with the RESTful style, particularly falling into the CRUD REST category. Some clients use the API to find [images related to some keyword](https://finto.fi/koko/en/page/p31083), some just randomly serve images in a interesting context such [memory game](http://natlibfi.github.io/NDL-VuFind2/api/memory-game.html) or [slide show](http://natlibfi.github.io/NDL-VuFind2/api/demo.html).
 
